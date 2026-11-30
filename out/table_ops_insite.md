@@ -1,0 +1,20 @@
+| method                      | model   | train   | test   |   budget |   threshold_p |   alerts_per_100bd |   sensitivity |   median_lead_h |    nna |   utility |   watch_per_100bd |   watch_only_catch |
+|:----------------------------|:--------|:--------|:-------|---------:|--------------:|-------------------:|--------------:|----------------:|-------:|----------:|------------------:|-------------------:|
+| qSOFA>=2 (no GCS)           | qsofa   | -       | A      |          |               |             56.669 |         0.277 |             6   | 37.485 |     0.02  |                   |                    |
+| MEWS>=5 (no AVPU)           | mews    | -       | A      |          |               |             30.801 |         0.304 |             5   | 18.505 |     0.049 |                   |                    |
+| MEWS at budget              | mews    | -       | A      |       20 |               |             11.209 |         0.154 |             3   | 13.345 |     0.023 |                   |                    |
+| uncalibrated @0.5           | lgbm    | A       | A      |          |               |             49.873 |         0.771 |            12   | 11.833 |     0.393 |                   |                    |
+| utility-optimal (no budget) | lgbm    | A       | A      |          |         0.024 |             76.566 |         0.872 |            12   | 16.071 |     0.428 |                   |                    |
+| calibrated + budget         | lgbm    | A       | A      |       20 |         0.078 |             19.164 |         0.52  |            12   |  6.747 |     0.298 |            55.89  |              0.277 |
+| uncalibrated @0.5           | gru     | A       | A      |          |               |             23.379 |         0.573 |            12   |  7.468 |     0.347 |                   |                    |
+| utility-optimal (no budget) | gru     | A       | A      |          |         0.027 |             46.438 |         0.763 |            12   | 11.139 |     0.366 |                   |                    |
+| calibrated + budget         | gru     | A       | A      |       20 |         0.044 |             18.386 |         0.525 |            12   |  6.404 |     0.341 |            60.731 |              0.307 |
+| qSOFA>=2 (no GCS)           | qsofa   | -       | B      |          |               |             36.58  |         0.275 |             4   | 36.73  |     0.009 |                   |                    |
+| MEWS>=5 (no AVPU)           | mews    | -       | B      |          |               |             23.412 |         0.323 |             3.5 | 20.014 |     0.063 |                   |                    |
+| MEWS at budget              | mews    | -       | B      |       20 |               |              7.667 |         0.179 |             3   | 11.829 |     0.033 |                   |                    |
+| uncalibrated @0.5           | lgbm    | B       | B      |          |               |             36.865 |         0.716 |             6   | 14.22  |     0.289 |                   |                    |
+| utility-optimal (no budget) | lgbm    | B       | B      |          |         0.032 |             67.612 |         0.838 |             7   | 22.276 |     0.352 |                   |                    |
+| calibrated + budget         | lgbm    | B       | B      |       20 |         0.082 |             20.187 |         0.511 |             6   | 10.915 |     0.189 |            59.297 |              0.319 |
+| uncalibrated @0.5           | gru     | B       | B      |          |               |             17.468 |         0.533 |             8   |  9.057 |     0.269 |                   |                    |
+| utility-optimal (no budget) | gru     | B       | B      |          |         0.027 |             48.468 |         0.742 |            10   | 18.035 |     0.271 |                   |                    |
+| calibrated + budget         | gru     | B       | B      |       20 |         0.042 |             21.31  |         0.585 |             8   | 10.06  |     0.281 |            60.23  |              0.201 |

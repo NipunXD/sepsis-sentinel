@@ -1,0 +1,11 @@
+.venv/
+data/
+node_modules/
+.next/
+.DS_Store
+out/scores.parquet
+paper/
+report/
+deck/
+logs/
+.claude/

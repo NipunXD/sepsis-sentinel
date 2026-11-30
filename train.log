@@ -1,0 +1,46 @@
+site A: 474060 training hours
+  lgbm: 87 trees, val AUPRC 0.105
+site B: 459765 training hours
+  lgbm: 171 trees, val AUPRC 0.175
+site A: 474060 training hours
+  gru epoch 0: val AUPRC 0.079
+  gru epoch 1: val AUPRC 0.081
+  gru epoch 2: val AUPRC 0.084
+  gru epoch 3: val AUPRC 0.090
+  gru epoch 4: val AUPRC 0.088
+  gru epoch 5: val AUPRC 0.089
+  gru epoch 6: val AUPRC 0.096
+  gru epoch 7: val AUPRC 0.096
+  gru epoch 8: val AUPRC 0.100
+  gru epoch 9: val AUPRC 0.095
+  gru epoch 10: val AUPRC 0.095
+  gru epoch 11: val AUPRC 0.092
+  gru epoch 12: val AUPRC 0.091
+  gru epoch 13: val AUPRC 0.085
+  gru epoch 14: val AUPRC 0.087
+site B: 459765 training hours
+  gru epoch 0: val AUPRC 0.082
+  gru epoch 1: val AUPRC 0.092
+  gru epoch 2: val AUPRC 0.099
+  gru epoch 3: val AUPRC 0.102
+  gru epoch 4: val AUPRC 0.097
+  gru epoch 5: val AUPRC 0.104
+  gru epoch 6: val AUPRC 0.103
+  gru epoch 7: val AUPRC 0.103
+  gru epoch 8: val AUPRC 0.105
+  gru epoch 9: val AUPRC 0.106
+  gru epoch 10: val AUPRC 0.107
+  gru epoch 11: val AUPRC 0.104
+  gru epoch 12: val AUPRC 0.113
+  gru epoch 13: val AUPRC 0.115
+  gru epoch 14: val AUPRC 0.114
+  gru epoch 15: val AUPRC 0.116
+  gru epoch 16: val AUPRC 0.117
+  gru epoch 17: val AUPRC 0.122
+  gru epoch 18: val AUPRC 0.130
+  gru epoch 19: val AUPRC 0.116
+  gru epoch 20: val AUPRC 0.096
+  gru epoch 21: val AUPRC 0.120
+  gru epoch 22: val AUPRC 0.116
+  gru epoch 23: val AUPRC 0.111
+  gru epoch 24: val AUPRC 0.118

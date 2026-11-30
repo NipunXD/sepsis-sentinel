@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 210 40% 98%;
+    --surface: 0 0% 100%;
+    --surface-raised: 210 40% 96%;
+    --surface-sunken: 214 32% 94%;
+    --border: 214 32% 91%;
+    --border-strong: 214 20% 78%;
+    --fg: 222 47% 11%;
+    --fg-muted: 215 22% 27%;
+    --fg-subtle: 215 18% 40%;
+    --accent: 243 75% 59%;
+    --accent-strong: 245 58% 51%;
+    --accent-fg: 0 0% 100%;
+    --accent-muted: 244 100% 97%;
+    color-scheme: light;
+  }
+  * { @apply border-border; }
+  html, body { @apply h-full; }
+  body {
+    @apply bg-bg text-fg antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "tnum";
+  }
+  .tnum { font-variant-numeric: tabular-nums; }
+  ::selection { @apply bg-accent/20 text-fg; }
+  * { scrollbar-width: thin; scrollbar-color: hsl(var(--border-strong)) transparent; }
+  :focus-visible { @apply outline-none ring-2 ring-accent/60 ring-offset-2 ring-offset-bg; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .card { @apply rounded-xl border border-border bg-surface shadow-card; }
+  .card-header { @apply flex min-h-[3rem] items-center justify-between gap-3 border-b border-border px-4 py-2.5; }
+  .card-title { @apply text-sm font-semibold tracking-tight text-fg; }
+  .section-label { @apply text-2xs font-semibold uppercase tracking-[0.08em] text-fg-subtle; }
+  .brand-mark {
+    background: linear-gradient(145deg, hsl(243 85% 68%), hsl(var(--accent)) 55%, hsl(250 70% 46%));
+    box-shadow: 0 2px 6px -1px hsl(var(--accent) / 0.45);
+  }
+  .btn {
+    @apply inline-flex h-8 items-center justify-center gap-1.5 rounded-lg border border-border bg-surface px-3 text-xs font-semibold text-fg-muted shadow-xs transition-colors hover:border-border-strong hover:text-fg disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary { @apply border-accent bg-accent text-accent-fg hover:bg-accent-strong hover:text-accent-fg; }
+  .btn-danger { @apply border-danger/30 bg-danger/5 text-danger hover:border-danger/60 hover:text-danger; }
+  .btn-ghost { @apply border-transparent bg-transparent shadow-none hover:bg-surface-raised; }
+  .input {
+    @apply h-8 rounded-lg border border-border bg-surface px-2.5 text-xs text-fg shadow-xs outline-none focus:border-accent focus:ring-2 focus:ring-accent/20;
+  }
+  .skeleton {
+    @apply relative overflow-hidden rounded-md bg-surface-sunken;
+  }
+  .skeleton::after {
+    content: "";
+    @apply absolute inset-0 -translate-x-full;
+    background: linear-gradient(90deg, transparent, hsl(0 0% 100% / 0.6), transparent);
+    animation: shimmer 1.4s infinite;
+  }
+}
